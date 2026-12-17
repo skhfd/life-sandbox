@@ -1,0 +1,9 @@
+{
+  "name": "人生沙盒 · AI开放世界",
+  "short_name": "人生沙盒",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b1120",
+  "theme_color": "#111827",
+  "lang": "zh-CN"
+}
